@@ -9661,14 +9661,14 @@
   },
   {
     "fecha": "2026-12-14",
-    "temp_media": 20.2,
-    "temp_max": 26.6,
-    "hora_max": "11:10",
+    "temp_media": 20.3,
+    "temp_max": 27.2,
+    "hora_max": "11:20",
     "temp_min": 18.1,
     "hora_min": "06:20",
-    "hum_media": 78.8,
+    "hum_media": 78.3,
     "hum_max": 90.0,
-    "hum_min": 46.0,
+    "hum_min": 44.0,
     "temp_suelo_10": 25.1,
     "temp_suelo_10_max": 26.2,
     "temp_suelo_10_min": 24.5,
@@ -9683,8 +9683,8 @@
     "hora_rafaga": "--",
     "dir_dom": "---",
     "grados_calor": 0.0,
-    "grados_frio": 0.9,
-    "registros": 68,
+    "grados_frio": 1.0,
+    "registros": 69,
     "fuente": "10min"
   }
 ]
