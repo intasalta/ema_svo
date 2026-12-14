@@ -1,7 +1,7 @@
 {
-  "ts": 1797286200,
+  "ts": 1797286800,
   "station_date": "14/12/2026",
-  "station_time": "19:10",
+  "station_time": "19:20",
   "siga_id": 494,
   "siga_internal_id": "A872924",
   "has_wind": false,
@@ -62,5 +62,5 @@
   "hi_wind_speed": null,
   "hi_monthly_wind_speed": null,
   "hi_yearly_wind_speed": null,
-  "generated_at": "2026-12-14 19:16:08"
+  "generated_at": "2026-12-14 19:31:23"
 }
