@@ -1,0 +1,60 @@
+name: Actualizar Datos SIGA INTA - Sta Victoria Oeste
+
+on:
+  schedule:
+    - cron: '5,35 * * * *'
+  workflow_dispatch:
+    inputs:
+      days:
+        description: 'Cantidad de días recientes a refrescar desde SIGA'
+        required: false
+        default: '2'
+      include_current_pdf:
+        description: 'Generar también el PDF del mes en curso (true/false)'
+        required: false
+        default: 'false'
+
+permissions:
+  contents: write
+
+jobs:
+  actualizar-clima:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout del repositorio
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instalar dependencias
+        run: |
+          python -m pip install --upgrade pip
+          pip install pandas openpyxl reportlab
+
+      - name: Descargar datos SIGA INTA y generar reportes
+        run: |
+          DAYS="${{ github.event.inputs.days || '2' }}"
+          EXTRA_FLAG=""
+          if [ "${{ github.event.inputs.include_current_pdf }}" = "true" ]; then
+            EXTRA_FLAG="--include-current-pdf"
+          fi
+          python actualizar_clima.py --days "$DAYS" $EXTRA_FLAG
+
+      - name: Confirmar y subir cambios (Commit & Push)
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add current.json archive_cache.json datos_diarios.json datos_diarios.csv \
+                  downld02.* downld08.* NOAAMO.TXT NOAAYR.TXT informes.json *.pdf || true
+          if git diff --staged --quiet; then
+            echo "No hay cambios nuevos para commitear."
+          else
+            git commit -m "Auto: Actualización SIGA Sta Victoria Oeste [skip ci]"
+            git push
+          fi
