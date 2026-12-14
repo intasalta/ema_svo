@@ -1,0 +1,17 @@
+{
+  "folder": "santa_victoria_oeste",
+  "siga_id": 494,
+  "siga_internal_id": "A872924",
+  "name": "Sta Victoria O -EEA Abra Pampa",
+  "short_name": "Sta Victoria Oeste",
+  "city": "Santa Victoria Oeste",
+  "province": "Salta",
+  "location_label": "Santa Victoria Oeste, Salta",
+  "description": "AER Santa Victoria Oeste • Avda. 24 de Septiembre s/n - Santa Victoria Oeste",
+  "latitude": -22.25,
+  "longitude": -64.96,
+  "elevation_m": 2367,
+  "model": "Nimbus THP (SIGA INTA)",
+  "has_wind": false,
+  "siga_url": "https://siga.inta.gob.ar/#/data"
+}
