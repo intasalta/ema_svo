@@ -9699,8 +9699,8 @@
     "hum_min": 95.0,
     "temp_suelo_10": 24.8,
     "temp_suelo_10_max": 25.9,
-    "temp_suelo_10_min": 24.2,
-    "rocio_medio": 14.0,
+    "temp_suelo_10_min": 24.1,
+    "rocio_medio": 13.9,
     "tension_vapor": 15.98,
     "horas_frio": 0.0,
     "unidades_frio": null,
@@ -9710,9 +9710,9 @@
     "rafaga_max": null,
     "hora_rafaga": "--",
     "dir_dom": "---",
-    "grados_calor": 0.8,
+    "grados_calor": 0.9,
     "grados_frio": 0.0,
-    "registros": 30,
+    "registros": 32,
     "fuente": "10min"
   }
 ]
