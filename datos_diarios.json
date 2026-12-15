@@ -9694,14 +9694,14 @@
     "hora_max": "00:00",
     "temp_min": 13.5,
     "hora_min": "06:00",
-    "hum_media": 97.2,
+    "hum_media": 97.0,
     "hum_max": 100.0,
-    "hum_min": 90.0,
+    "hum_min": 87.0,
     "temp_suelo_10": 24.5,
     "temp_suelo_10_max": 25.9,
     "temp_suelo_10_min": 23.6,
-    "rocio_medio": 13.7,
-    "tension_vapor": 15.63,
+    "rocio_medio": 13.6,
+    "tension_vapor": 15.6,
     "horas_frio": 0.0,
     "unidades_frio": null,
     "lluvia_mm": 1.5,
@@ -9712,7 +9712,7 @@
     "dir_dom": "---",
     "grados_calor": 1.3,
     "grados_frio": 0.0,
-    "registros": 44,
+    "registros": 45,
     "fuente": "10min"
   }
 ]
