@@ -9710,9 +9710,9 @@
     "rafaga_max": null,
     "hora_rafaga": "--",
     "dir_dom": "---",
-    "grados_calor": 2.4,
+    "grados_calor": 2.5,
     "grados_frio": 0.0,
-    "registros": 101,
+    "registros": 102,
     "fuente": "10min"
   }
 ]
