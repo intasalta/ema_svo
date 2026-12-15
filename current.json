@@ -1,16 +1,16 @@
 {
-  "ts": 1797342000,
+  "ts": 1797343800,
   "station_date": "15/12/2026",
-  "station_time": "10:40",
+  "station_time": "11:10",
   "siga_id": 494,
   "siga_internal_id": "A872924",
   "has_wind": false,
-  "temp_out": 16.9,
-  "hum_out": 69.0,
-  "dew_point": 11.2,
-  "heat_index": 16.9,
-  "wind_chill": 16.9,
-  "tension_vapor": 13.28,
+  "temp_out": 17.1,
+  "hum_out": 70.0,
+  "dew_point": 11.6,
+  "heat_index": 17.1,
+  "wind_chill": 17.1,
+  "tension_vapor": 13.64,
   "temp_soil_10": 23.4,
   "battery_v": 13.3,
   "wind_speed": null,
@@ -62,5 +62,5 @@
   "hi_wind_speed": null,
   "hi_monthly_wind_speed": null,
   "hi_yearly_wind_speed": null,
-  "generated_at": "2026-12-15 11:01:40"
+  "generated_at": "2026-12-15 11:16:03"
 }
