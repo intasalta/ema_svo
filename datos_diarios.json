@@ -9717,14 +9717,14 @@
   },
   {
     "fecha": "2026-12-16",
-    "temp_media": 11.5,
-    "temp_max": 18.1,
-    "hora_max": "09:00",
+    "temp_media": 11.6,
+    "temp_max": 18.7,
+    "hora_max": "09:20",
     "temp_min": 9.1,
     "hora_min": "06:40",
-    "hum_media": 94.1,
+    "hum_media": 93.5,
     "hum_max": 100.0,
-    "hum_min": 59.0,
+    "hum_min": 56.0,
     "temp_suelo_10": 21.1,
     "temp_suelo_10_max": 22.2,
     "temp_suelo_10_min": 20.1,
@@ -9740,7 +9740,7 @@
     "dir_dom": "---",
     "grados_calor": 2.6,
     "grados_frio": 0.0,
-    "registros": 56,
+    "registros": 57,
     "fuente": "10min"
   }
 ]
