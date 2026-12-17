@@ -9472,7 +9472,7 @@
     "hora_min": "23:40",
     "hum_media": 64.0,
     "hum_max": 78.0,
-    "hum_min": 49.0,
+    "hum_min": 50.0,
     "temp_suelo_10": 22.7,
     "temp_suelo_10_max": 25.4,
     "temp_suelo_10_min": 23.1,
@@ -9488,7 +9488,7 @@
     "dir_dom": "---",
     "grados_calor": 0.0,
     "grados_frio": 0.6,
-    "registros": 44,
+    "registros": 43,
     "fuente": "diario"
   },
   {
