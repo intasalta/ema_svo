@@ -9523,7 +9523,7 @@
     "fecha": "2026-12-09",
     "temp_media": 19.8,
     "temp_max": 29.1,
-    "hora_max": "14:10",
+    "hora_max": "14:20",
     "temp_min": 13.7,
     "hora_min": "22:00",
     "hum_media": 74.0,
@@ -9543,8 +9543,8 @@
     "hora_rafaga": "--",
     "dir_dom": "---",
     "grados_calor": 0.2,
-    "grados_frio": 1.1,
-    "registros": 59,
+    "grados_frio": 1.0,
+    "registros": 58,
     "fuente": "diario"
   },
   {
