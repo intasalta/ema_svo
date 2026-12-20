@@ -9572,7 +9572,7 @@
     "dir_dom": "---",
     "grados_calor": 0.4,
     "grados_frio": 2.8,
-    "registros": 113,
+    "registros": 112,
     "fuente": "diario"
   },
   {
@@ -9852,7 +9852,7 @@
     "dir_dom": "---",
     "grados_calor": 0.0,
     "grados_frio": 0.1,
-    "registros": 32,
+    "registros": 33,
     "fuente": "10min"
   }
 ]
