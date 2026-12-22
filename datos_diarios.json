@@ -9607,7 +9607,7 @@
     "fecha": "2026-12-12",
     "temp_media": 22.8,
     "temp_max": 33.0,
-    "hora_max": "15:40",
+    "hora_max": "15:50",
     "temp_min": 15.6,
     "hora_min": "23:50",
     "hum_media": 65.0,
@@ -9627,8 +9627,8 @@
     "hora_rafaga": "--",
     "dir_dom": "---",
     "grados_calor": 0.0,
-    "grados_frio": 1.2,
-    "registros": 50,
+    "grados_frio": 1.1,
+    "registros": 49,
     "fuente": "diario"
   },
   {
