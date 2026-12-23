@@ -36,9 +36,9 @@
   "low_hum_time": "12:50",
   "hi_humidity": 92.0,
   "hi_hum_time": "01:10",
-  "low_monthly_humidity": 10.0,
+  "low_monthly_humidity": 12.0,
   "hi_monthly_humidity": 100.0,
-  "low_yearly_humidity": 10.0,
+  "low_yearly_humidity": 12.0,
   "hi_yearly_humidity": 100.0,
   "mean_soil_10": 26.9,
   "low_soil_10": 25.7,
@@ -62,5 +62,5 @@
   "hi_wind_speed": null,
   "hi_monthly_wind_speed": null,
   "hi_yearly_wind_speed": null,
-  "generated_at": "2026-12-23 13:46:08"
+  "generated_at": "2026-12-23 14:01:44"
 }
