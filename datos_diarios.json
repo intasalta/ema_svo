@@ -9683,8 +9683,8 @@
     "hora_rafaga": "--",
     "dir_dom": "---",
     "grados_calor": 0.0,
-    "grados_frio": 0.9,
-    "registros": 58,
+    "grados_frio": 0.8,
+    "registros": 56,
     "fuente": "diario"
   },
   {
