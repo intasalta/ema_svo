@@ -9684,7 +9684,7 @@
     "dir_dom": "---",
     "grados_calor": 0.0,
     "grados_frio": 2.6,
-    "registros": 98,
+    "registros": 97,
     "fuente": "diario"
   },
   {
@@ -9935,8 +9935,8 @@
     "hora_rafaga": "--",
     "dir_dom": "---",
     "grados_calor": 0.0,
-    "grados_frio": 8.0,
-    "registros": 142,
+    "grados_frio": 8.1,
+    "registros": 144,
     "fuente": "diario"
   },
   {
