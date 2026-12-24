@@ -9668,7 +9668,7 @@
     "hora_min": "23:50",
     "hum_media": 72.0,
     "hum_max": 99.0,
-    "hum_min": 42.0,
+    "hum_min": 43.0,
     "temp_suelo_10": 26.1,
     "temp_suelo_10_max": 28.1,
     "temp_suelo_10_min": 26.0,
@@ -9683,8 +9683,8 @@
     "hora_rafaga": "--",
     "dir_dom": "---",
     "grados_calor": 0.0,
-    "grados_frio": 1.4,
-    "registros": 67,
+    "grados_frio": 1.3,
+    "registros": 65,
     "fuente": "diario"
   },
   {
