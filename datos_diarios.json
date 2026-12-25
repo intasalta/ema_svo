@@ -9691,7 +9691,7 @@
     "fecha": "2026-12-15",
     "temp_media": 14.8,
     "temp_max": 19.1,
-    "hora_max": "17:40",
+    "hora_max": "18:20",
     "temp_min": 12.5,
     "hora_min": "21:40",
     "hum_media": 89.0,
@@ -9710,9 +9710,9 @@
     "rafaga_max": null,
     "hora_rafaga": "--",
     "dir_dom": "---",
-    "grados_calor": 1.5,
+    "grados_calor": 1.4,
     "grados_frio": 0.0,
-    "registros": 38,
+    "registros": 37,
     "fuente": "diario"
   },
   {
@@ -9991,8 +9991,8 @@
     "hora_rafaga": "--",
     "dir_dom": "---",
     "grados_calor": 0.0,
-    "grados_frio": 5.8,
-    "registros": 107,
+    "grados_frio": 5.9,
+    "registros": 108,
     "fuente": "10min"
   }
 ]
