@@ -1,7 +1,7 @@
 {
-  "ts": 1798186200,
+  "ts": 1798186800,
   "station_date": "25/12/2026",
-  "station_time": "05:10",
+  "station_time": "05:20",
   "siga_id": 494,
   "siga_internal_id": "A872924",
   "has_wind": false,
@@ -40,7 +40,7 @@
   "hi_monthly_humidity": 100.0,
   "low_yearly_humidity": 14.0,
   "hi_yearly_humidity": 100.0,
-  "mean_soil_10": 28.3,
+  "mean_soil_10": 28.2,
   "low_soil_10": 27.2,
   "low_soil_10_time": "05:10",
   "hi_soil_10": 29.4,
@@ -62,5 +62,5 @@
   "hi_wind_speed": null,
   "hi_monthly_wind_speed": null,
   "hi_yearly_wind_speed": null,
-  "generated_at": "2026-12-25 05:16:14"
+  "generated_at": "2026-12-25 05:31:32"
 }
