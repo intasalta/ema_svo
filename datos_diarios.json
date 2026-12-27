@@ -9719,7 +9719,7 @@
     "fecha": "2026-12-16",
     "temp_media": 17.7,
     "temp_max": 27.7,
-    "hora_max": "22:40",
+    "hora_max": "22:50",
     "temp_min": 9.1,
     "hora_min": "23:50",
     "hum_media": 70.0,
@@ -9740,7 +9740,7 @@
     "dir_dom": "---",
     "grados_calor": 0.1,
     "grados_frio": 0.0,
-    "registros": 8,
+    "registros": 7,
     "fuente": "diario"
   },
   {
