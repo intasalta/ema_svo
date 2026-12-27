@@ -9766,9 +9766,9 @@
     "rafaga_max": null,
     "hora_rafaga": "--",
     "dir_dom": "---",
-    "grados_calor": 1.1,
+    "grados_calor": 1.0,
     "grados_frio": 4.0,
-    "registros": 130,
+    "registros": 129,
     "fuente": "diario"
   },
   {
