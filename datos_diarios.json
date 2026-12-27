@@ -9752,7 +9752,7 @@
     "hora_min": "23:40",
     "hum_media": 70.0,
     "hum_max": 92.0,
-    "hum_min": 39.0,
+    "hum_min": 40.0,
     "temp_suelo_10": 24.3,
     "temp_suelo_10_max": 27.5,
     "temp_suelo_10_min": 24.9,
@@ -9767,8 +9767,8 @@
     "hora_rafaga": "--",
     "dir_dom": "---",
     "grados_calor": 0.0,
-    "grados_frio": 1.7,
-    "registros": 55,
+    "grados_frio": 1.6,
+    "registros": 54,
     "fuente": "diario"
   },
   {
