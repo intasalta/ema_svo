@@ -9796,7 +9796,7 @@
     "dir_dom": "---",
     "grados_calor": 0.8,
     "grados_frio": 4.5,
-    "registros": 131,
+    "registros": 130,
     "fuente": "diario"
   },
   {
@@ -10068,7 +10068,7 @@
     "tension_vapor": 14.2,
     "horas_frio": 0.0,
     "unidades_frio": null,
-    "lluvia_mm": 3.0,
+    "lluvia_mm": 3.75,
     "prec_max30": 0.75,
     "viento_med": null,
     "rafaga_max": null,
@@ -10076,7 +10076,7 @@
     "dir_dom": "---",
     "grados_calor": 0.6,
     "grados_frio": 0.0,
-    "registros": 14,
+    "registros": 15,
     "fuente": "10min"
   }
 ]
