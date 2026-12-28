@@ -9777,7 +9777,7 @@
     "temp_max": 30.6,
     "hora_max": "12:50",
     "temp_min": 13.6,
-    "hora_min": "06:30",
+    "hora_min": "06:40",
     "hum_media": 67.0,
     "hum_max": 97.0,
     "hum_min": 29.0,
@@ -9794,9 +9794,9 @@
     "rafaga_max": null,
     "hora_rafaga": "--",
     "dir_dom": "---",
-    "grados_calor": 0.3,
+    "grados_calor": 0.2,
     "grados_frio": 4.5,
-    "registros": 106,
+    "registros": 104,
     "fuente": "diario"
   },
   {
@@ -10076,7 +10076,7 @@
     "dir_dom": "---",
     "grados_calor": 1.6,
     "grados_frio": 0.0,
-    "registros": 39,
+    "registros": 40,
     "fuente": "10min"
   }
 ]
