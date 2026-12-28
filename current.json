@@ -1,7 +1,7 @@
 {
-  "ts": 1798445400,
+  "ts": 1798446000,
   "station_date": "28/12/2026",
-  "station_time": "05:10",
+  "station_time": "05:20",
   "siga_id": 494,
   "siga_internal_id": "A872924",
   "has_wind": false,
@@ -19,7 +19,7 @@
   "wind_dir": "---",
   "rain_day": 6.8,
   "rain_max30": 0.75,
-  "rain_4d": 9.2,
+  "rain_4d": 17.5,
   "rain_month": 41.2,
   "rain_year": 358.5,
   "sunrise": "06:37",
@@ -62,5 +62,5 @@
   "hi_wind_speed": null,
   "hi_monthly_wind_speed": null,
   "hi_yearly_wind_speed": null,
-  "generated_at": "2026-12-28 05:16:22"
+  "generated_at": "2026-12-28 05:31:27"
 }
