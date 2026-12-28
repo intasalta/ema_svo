@@ -10074,9 +10074,9 @@
     "rafaga_max": null,
     "hora_rafaga": "--",
     "dir_dom": "---",
-    "grados_calor": 1.6,
+    "grados_calor": 1.7,
     "grados_frio": 0.0,
-    "registros": 41,
+    "registros": 42,
     "fuente": "10min"
   }
 ]
