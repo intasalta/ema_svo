@@ -9823,8 +9823,8 @@
     "hora_rafaga": "--",
     "dir_dom": "---",
     "grados_calor": 0.0,
-    "grados_frio": 1.0,
-    "registros": 41,
+    "grados_frio": 0.9,
+    "registros": 40,
     "fuente": "diario"
   },
   {
