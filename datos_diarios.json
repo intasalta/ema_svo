@@ -9852,7 +9852,7 @@
     "dir_dom": "---",
     "grados_calor": 0.1,
     "grados_frio": 5.4,
-    "registros": 137,
+    "registros": 136,
     "fuente": "diario"
   },
   {
@@ -10130,9 +10130,9 @@
     "rafaga_max": null,
     "hora_rafaga": "--",
     "dir_dom": "---",
-    "grados_calor": 0.1,
+    "grados_calor": 0.2,
     "grados_frio": 0.0,
-    "registros": 8,
+    "registros": 9,
     "fuente": "10min"
   }
 ]
