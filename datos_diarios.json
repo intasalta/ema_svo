@@ -9880,7 +9880,7 @@
     "dir_dom": "---",
     "grados_calor": 0.1,
     "grados_frio": 6.1,
-    "registros": 128,
+    "registros": 127,
     "fuente": "diario"
   },
   {
@@ -10160,7 +10160,7 @@
     "dir_dom": "---",
     "grados_calor": 0.6,
     "grados_frio": 0.0,
-    "registros": 17,
+    "registros": 18,
     "fuente": "10min"
   }
 ]
