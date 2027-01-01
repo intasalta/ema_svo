@@ -9907,8 +9907,8 @@
     "hora_rafaga": "--",
     "dir_dom": "---",
     "grados_calor": 0.0,
-    "grados_frio": 1.8,
-    "registros": 41,
+    "grados_frio": 1.7,
+    "registros": 40,
     "fuente": "diario"
   },
   {
@@ -10188,7 +10188,7 @@
     "dir_dom": "---",
     "grados_calor": 1.9,
     "grados_frio": 0.2,
-    "registros": 104,
+    "registros": 105,
     "fuente": "10min"
   }
 ]
