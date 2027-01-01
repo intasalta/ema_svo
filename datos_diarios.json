@@ -9908,7 +9908,7 @@
     "dir_dom": "---",
     "grados_calor": 0.2,
     "grados_frio": 7.1,
-    "registros": 124,
+    "registros": 122,
     "fuente": "diario"
   },
   {
@@ -10188,7 +10188,7 @@
     "dir_dom": "---",
     "grados_calor": 0.6,
     "grados_frio": 0.0,
-    "registros": 21,
+    "registros": 22,
     "fuente": "10min"
   }
 ]
